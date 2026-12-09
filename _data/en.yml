@@ -3,8 +3,10 @@ course:
   subtitle: "An introductory tutorial for protein domains"
   hero_kicker_text: "Online tutorial"
   slug: "Proteins-domains"
-  image: ""
+  image: "https://trainingcontent.embl.org/sites/default/files/book-images/image%20%2820%29.png"
   training_url: "https://www.ebi.ac.uk/training/online/courses/proteins-domains/"
+  space_url: "https://www.bioinfotraining-community.org/spaces/alphafold/"
+  space_text: "AlphaFold and structural biology"
 
 languages:
   - code: en
