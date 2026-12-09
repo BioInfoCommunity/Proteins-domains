@@ -1,0 +1,22 @@
+---
+layout: default
+title: 'Structure-based domain identification methods'
+---
+
+# Structure-based domain identification methods
+
+Protein sequence evolves much faster than protein structure. Two proteins sharing only 15% sequence identity may nevertheless adopt virtually identical three-dimensional folds, because many different amino acid sequences can give rise to the same stable structure. As a result, structural similarity often persists long after detectable sequence similarity has been lost, allowing structure comparison to reveal evolutionary relationships that sequence-based methods may miss ([Burkhard R., 1999)](https://doi.org/10.1093/protein/12.2.85).
+
+## Why structure is more conserved than sequence
+
+Protein structure often retains detectable evolutionary signals long after sequence similarity has been lost [(Chothia & Lesk, 1986)](https://doi.org/10.1002/j.1460-2075.1986.tb04288.x). Conserved structural cores can reveal common ancestry between proteins whose sequences have diverged beyond the limits of reliable sequence comparison, making structure-based comparison a powerful approach for identifying remote homologues. Domains also behave as reusable evolutionary building blocks, providing the basis for structural classification systems such as CATH, SCOP and ECOD that organise proteins according to structural and evolutionary relationships rather than sequence similarity alone. These concepts are reviewed comprehensively by [Bordin et al. (2021)](https://doi.org/10.3389/fmolb.2021.668184).
+
+This reflects the fact that many different amino acid sequences can adopt essentially the same three-dimensional fold while preserving the structural features required for function. In particular, the overall fold and the spatial arrangement of functional residues are often more constrained than the underlying amino acid sequence [(Chothia, C., & Lesk, A., 1986).](https://doi.org/10.1002/j.1460-2075.1986.tb04288.x)
+
+Because of physical constraints on how polypeptide chains can fold, the number of distinct protein structures is far smaller than the number of possible amino-acid sequences. In other words, fold space is far more limited than the sequence space ([Illergård, K., Ardell, D.H. and Elofsson, A., 2009](https://doi.org/10.1002/prot.22458)).
+
+The result is that the overall three-dimensional fold is often more conserved over evolutionary time than the underlying amino acid sequence. Many homologous proteins accumulate sufficient sequence changes that their evolutionary relationship is no longer detectable by sequence comparison alone, yet they retain a recognisably similar overall structure. Although protein folds can evolve and some proteins undergo substantial conformational changes in response to their environment, structural similarity often persists longer than sequence similarity. Consequently, structural comparisons provide a powerful means of identifying distant evolutionary relationships that may not be apparent from sequence alone.
+
+Structure-based domain identification methods have been applied systematically to the known universe of protein sequences and structures using both classical and machine learning-based approaches, including recent methods such as Chainsaw ([Wells et al., 2024](https://doi.org/10.1093/bioinformatics/btae296)), [DPAM](https://doi.org/10.1038/s41467-023-43934-4)(Zhu et al., 2023) , and [Merizo](https://doi.org/10.1038/s41467-023-43934-4) Lau et al., 2023). The resulting annotations are organised into databases. These databases are not merely archives, they are active classification systems that embody specific scientific philosophies about how structural domains are defined, grouped, and related. Understanding those philosophies is essential for interpreting and using the databases correctly.
+
+There are several databases that every researcher working with protein sequences or structures will encounter repeatedly. They differ in what they classify (sequence vs. structure), how they define relatedness (by sequence similarity, structural topology, or evolutionary homology), and the kinds of biological problems they are best suited to address ([Wang Y, et al., 2021](https://doi.org/10.1016/j.csbj.2021.01.041)).

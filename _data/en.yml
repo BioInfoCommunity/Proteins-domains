@@ -1,0 +1,60 @@
+course:
+  title: "Protein domains: structure, classification, and evolution"
+  subtitle: "An introductory tutorial for protein domains"
+  hero_kicker_text: "Online tutorial"
+  slug: "Proteins-domains"
+  image: ""
+  training_url: "https://www.ebi.ac.uk/training/online/courses/proteins-domains/"
+
+languages:
+  - code: en
+    name: English
+
+labels:
+  time_to_complete_text: "Time to complete"
+  time_to_complete_value: "3 hours"
+  difficulty_text: "Difficulty"
+  difficulty_value: ""
+  last_updated_text: "Last reviewed"
+  last_updated_value: "June 2026"
+  written_by_text: "Written by"
+  written_by_name:
+    - name: "Razan Abbara"
+      profile_url: null
+      orcid: null
+    - name: "Antonina Entcheva Andreeva"
+      profile_url: null
+      orcid: null
+    - name: "Alex Bateman"
+      profile_url: null
+      orcid: null
+    - name: "Jennifer Fleming"
+      profile_url: null
+      orcid: null
+    - name: "Yonathan Yitshak Goldtzvik"
+      profile_url: null
+      orcid: null
+    - name: "Paulyna Magaña"
+      profile_url: null
+      orcid: null
+    - name: "Antonio da Silva Neto"
+      profile_url: null
+      orcid: null
+    - name: "Christine Orengo"
+      profile_url: null
+      orcid: null
+    - name: "Marcelo Querino"
+      profile_url: null
+      orcid: null
+    - name: "Vaishali Waman"
+      profile_url: null
+      orcid: null
+  translated_by_text: null
+  translated_by_name:
+    - name: null
+      profile_url: null
+      orcid: null
+  next: "Next"
+  previous: "Previous"
+  contents: "Contents"
+  language: "Language"

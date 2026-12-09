@@ -1,0 +1,12 @@
+---
+layout: default
+title: 'Domain fusion and fission'
+---
+
+# Domain fusion and fission
+
+Most proteins consist of one or more structural domains that can be reorganised during evolution to create new multidomain architectures. Changes in domain architecture generally arise through a small number of elementary evolutionary events, including insertion or deletion of domains, substitution of one domain for another, and duplication of existing domains within the same protein. Together, these processes modify the arrangement and composition of domains within proteins, allowing new combinations of structural and functional modules to emerge over evolutionary time ([Björklund et al., 2005](https://doi.org/10.1016/j.jmb.2005.08.067); [Pasek et al., 2006](https://doi.org/10.1093/bioinformatics/btl135))
+
+**Domain fusion**, the joining of previously independent domain-encoding sequences into a single polypeptide, is a major mechanism for generating new multidomain architectures. The evolutionary inference from fusion is particularly powerful in the context of functional annotation: when two domains found fused in one organism are encoded as separate proteins in another, the fusion event is strong evidence that the two domains function in the same biological process, a principle sometimes called the *Rosetta Stone approach* to protein function prediction. If domain A and domain B are encoded as a single polypeptide in organism X, this predicts that the corresponding separate proteins in organism Y physically interact or participate in a common pathway, providing a testable hypothesis derivable entirely from comparative genomic analysis ([Marcotte E.M. et al., 1999](https://www.science.org/doi/10.1126/science.285.5428.751); [Pasek et al., 2006](https://doi.org/10.1093/bioinformatics/btl135)).
+
+On the other hand, **domain fission** can produce proteins that may continue to interact non-covalently to reconstitute the activity of the ancestral multidomain protein, while gaining the advantage of independent regulation of expression, localisation, or post-translational modification. Comparative analyses indicate that both fusion and fission have played major roles in shaping protein architectures across genomes ([Pasek et al., 2006](https://doi.org/10.1093/bioinformatics/btl135)). Recognising that architectural differences between homologous proteins may reflect such events is therefore important when interpreting comparative domain architectures.

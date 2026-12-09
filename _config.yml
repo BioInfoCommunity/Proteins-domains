@@ -1,0 +1,4 @@
+# Course-specific values. The rest of the config comes from course-template.
+title: "Protein domains: structure, classification, and evolution"
+description: "A practical introduction to protein domains: how to recognise, classify and interpret them across life science research."
+url: "https://bioinfocommunity.github.io/Proteins-domains"
